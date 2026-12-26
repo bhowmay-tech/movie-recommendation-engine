@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import { recommend } from '../src/engine.mjs';
+test('returns sci-fi matches for Interstellar', () => { const r = recommend({ movieId: 1, limit: 4 }); assert.equal(r.length, 4); assert.ok(r[0].matchPct > 40); });

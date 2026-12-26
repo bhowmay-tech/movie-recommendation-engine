@@ -1,0 +1,17 @@
+{
+  "name": "movie-recommendation-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Content-based cosine similarity recommender with genre, mood, and director weighting.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT",
+  "author": "Gagan Sai Sarva Bhowma <bhowma.y@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bhowmay-tech/movie-recommendation-engine.git"
+  }
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Movie Recommendation Engine — BHOWMAVERSE</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">MINOR 07 · Recommender Systems</div>
+        <h1>Movie Recommendation Engine</h1>
+        <p class="subtitle">Content-based cosine similarity ranking with explainable shared attributes.</p>
+      </div>
+      <span class="badge">● LOCAL ENGINE READY</span>
+    </header>
+    
+        <section class="card" style="margin-bottom:18px">
+          <h2>Preference Vector</h2>
+          <div class="grid-3">
+            <div><label>Because you liked</label><select id="movie"></select></div>
+            <div><label>Mood keywords</label><input id="mood" placeholder="e.g. cars, ai, space, epic" /></div>
+            <div><label>Genre filter</label><select id="genre"><option value="">All Genres</option><option>Sci-Fi</option><option>Action</option><option>Drama</option><option>Thriller</option><option>Biography</option></select></div>
+          </div>
+          <div class="row"><button id="btn">Generate Recommendations</button></div>
+        </section>
+        <div id="grid" class="grid-3"></div>
+      
+    <footer class="footer">
+      <span>BHOWMAVERSE · movie-recommendation-engine</span>
+      <span>MIT © 2026 Gagan Sai Sarva Bhowma</span>
+    </footer>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
